@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZG Account Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #07111f;
+            color: white;
+            padding: 18px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #0879ff, #6c2cff);
+            border-radius: 20px;
+            margin-bottom: 18px;
+        }
+
+        .header h1 {
+            font-size: 27px;
+        }
+
+        .header p {
+            margin-top: 7px;
+            opacity: .85;
+        }
+
+        .balance {
+            background: #101d2e;
+            border: 1px solid #263b55;
+            border-radius: 18px;
+            padding: 18px;
+            margin-bottom: 18px;
+        }
+
+        .balance-title {
+            color: #9db0c8;
+            font-size: 14px;
+        }
+
+        .balance-amount {
+            color: #35e879;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .card {
+            border: 0;
+            min-height: 105px;
+            border-radius: 18px;
+            color: white;
+            text-align: left;
+            padding: 17px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .card span {
+            display: block;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .blue {
+            background: linear-gradient(135deg, #0787ff, #0758d9);
+        }
+
+        .green {
+            background: linear-gradient(135deg, #19b85a, #07843c);
+        }
+
+        .purple {
+            background: linear-gradient(135deg, #8b35ff, #5420b8);
+        }
+
+        .orange {
+            background: linear-gradient(135deg, #ff9f19, #d65d00);
+        }
+
+        .cyan {
+            background: linear-gradient(135deg, #00bcd4, #007d91);
+        }
+
+        .pink {
+            background: linear-gradient(135deg, #ff368c, #b80058);
+        }
+
+        .footer {
+            margin-top: 18px;
+            padding: 16px;
+            background: #101d2e;
+            border-radius: 18px;
+            text-align: center;
+            color: #9db0c8;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🛍️ ZG ACCOUNT STORE</h1>
+        <p>Premium Store • Fast Delivery</p>
+    </div>
+
+    <div class="balance">
+        <div class="balance-title">💰 WALLET BALANCE</div>
+        <div class="balance-amount">₹0.00</div>
+    </div>
+
+    <div class="grid">
+
+        <button class="card blue" onclick="buyAccount()">
+            <span>🔥</span>
+            Buy Account
+        </button>
+
+        <button class="card green" onclick="deposit()">
+            <span>💰</span>
+            Deposit
+        </button>
+
+        <button class="card purple" onclick="profile()">
+            <span>👤</span>
+            My Profile
+        </button>
+
+        <button class="card orange" onclick="orders()">
+            <span>🧾</span>
+            My Orders
+        </button>
+
+        <button class="card cyan" onclick="stats()">
+            <span>📊</span>
+            My Stats
+        </button>
+
+        <button class="card pink" onclick="support()">
+            <span>🎧</span>
+            Support
+        </button>
+
+    </div>
+
+    <div class="footer">
+        🔐 Secure Store &nbsp; • &nbsp; ⚡ Fast Service
+    </div>
+
+    <script>
+        function tg() {
+            if (window.Telegram && Telegram.WebApp) {
+                Telegram.WebApp.ready();
+                Telegram.WebApp.expand();
+            }
+        }
+
+        function buyAccount() {
+            alert("🔥 Buy Account\n\nStock section coming soon.");
+        }
+
+        function deposit() {
+            alert("💰 Deposit\n\nWallet deposit system coming soon.");
+        }
+
+        function profile() {
+            alert("👤 My Profile");
+        }
+
+        function orders() {
+            alert("🧾 My Orders");
+        }
+
+        function stats() {
+            alert("📊 My Stats");
+        }
+
+        function support() {
+            alert("🎧 Support");
+        }
+
+        tg();
+    </script>
+
+</body>
+</html>
